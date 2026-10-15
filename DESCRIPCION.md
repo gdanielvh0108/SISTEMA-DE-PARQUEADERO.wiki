@@ -4,7 +4,8 @@ Un generador de placas (C++) envía datos por socket a un visualizador (Python) 
 
 ## Arquitectura
 
-![UML](uml.png)
+<img width="1674" height="1285" alt="uml" src="https://github.com/user-attachments/assets/fdbb2576-df55-4e87-8e00-f71974d907d3" />
+
 
 - **GeneradorPlacas / ClienteSocket:** crean y envían el mensaje.
 - **Receptor:** clase principal de la librería; usa `ServidorSocket`, `Parqueadero` e `Historial`.
